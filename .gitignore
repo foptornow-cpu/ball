@@ -1,0 +1,32 @@
+# Unity
+/Library/
+/Temp/
+/Obj/
+/Build/
+/Builds/
+/Logs/
+/UserSettings/
+/obj/
+/ExportedObj/
+
+# Visual Studio
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+
+# Rider
+.idea/
+
+# Mac
+.DS_Store
+*.app
+
+# Android
+*.keystore
+*.apk
+*.aab
